@@ -1,0 +1,2 @@
+Placez ici le fichier postgresql-42.x.x.jar (driver JDBC PostgreSQL).
+Téléchargement : https://jdbc.postgresql.org/download/

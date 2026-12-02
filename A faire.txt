@@ -1,0 +1,6 @@
+-Après que deux personnes se soient matchés, ajouter un bouton contacter ou pas,donc, 
+il faut que chaque utilisateur ajoute son contact.
+-Bouton retour
+-Ajouter plus de contenu, de personnes et de fonctionnalités d'un vrai site
+-Informations et sites plus adaptées à Madagascar
+-Ajouter des photos de profil
