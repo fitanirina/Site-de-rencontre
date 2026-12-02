@@ -1,0 +1,2 @@
+-- Utilisez schema_only.sql dans pgAdmin (base rencontre_db)
+-- Si la base existe deja : executer migration_v2.sql
